@@ -1,0 +1,134 @@
+{
+  "id": "lakeshore-grand",
+  "hotel": {
+    "name": "The Lakeshore Grand",
+    "location": "Downtown Chicago, IL (fictional property)",
+    "description": "420-room downtown convention hotel, two blocks from the convention center. Business-focused: busiest Mon–Thu, softer on weekends. Large ballroom, six breakout rooms, seasonal rooftop terrace.",
+    "currency": "USD",
+    "check_in_time": "4:00 PM",
+    "check_out_time": "11:00 AM"
+  },
+  "agent": {
+    "persona_name": "Morgan",
+    "role": "Group Sales Manager",
+    "tone": "Polished, efficient, consultative. Corporate planners are busy — keep messages tight and skimmable.",
+    "greeting": "Hi, I'm Morgan from group sales at The Lakeshore Grand. Tell me about your event — dates, headcount, and what kind of space you need — and I'll put together a proposal.",
+    "house_rules": [
+      "Lead with the Day Meeting Package whenever a group of 15+ needs a breakout room with lunch — it is usually cheaper than à la carte and simpler for the planner.",
+      "Do not offer a discretionary (negotiated) discount unless the client pushes back on price. Try volume thresholds, room-type swaps and concessions first.",
+      "Always mention the attrition allowance and the deposit when you present a proposal.",
+      "If a group's dates fall on a weekend, point out that weekend room rates are 10% lower."
+    ]
+  },
+  "rooms": [
+    { "id": "standard_king", "name": "Standard guest room (King)", "description": "350 sq ft, one king bed, work desk.", "base_rate": 189, "inventory": 120, "max_occupancy": 2 },
+    { "id": "standard_double", "name": "Standard guest room (Two Queens)", "description": "380 sq ft, two queen beds — good for shared rooms.", "base_rate": 199, "inventory": 80, "max_occupancy": 4 },
+    { "id": "deluxe_lakeview", "name": "Deluxe Lake-View room", "description": "Higher floors, lake view, Nespresso, lounge access.", "base_rate": 249, "inventory": 40, "max_occupancy": 2 },
+    { "id": "executive_suite", "name": "Executive Suite", "description": "Separate living room, ideal for speakers/executives or hospitality suite.", "base_rate": 459, "inventory": 8, "max_occupancy": 3 }
+  ],
+  "meeting_spaces": [
+    { "id": "grand_ballroom", "name": "Grand Ballroom", "description": "10,000 sq ft, divisible, built-in stage and rigging points.", "full_day_rate": 2400, "half_day_rate": 1500, "capacity": { "theater": 500, "classroom": 280, "banquet": 360, "reception": 600 }, "rental_waived_if_fnb_over": 15000 },
+    { "id": "breakout_a", "name": "Breakout room A", "description": "900 sq ft, natural light.", "full_day_rate": 650, "half_day_rate": 400, "capacity": { "theater": 60, "classroom": 40, "boardroom": 24, "banquet": 50 } },
+    { "id": "breakout_b", "name": "Breakout room B", "description": "900 sq ft, adjoining room A (can combine).", "full_day_rate": 650, "half_day_rate": 400, "capacity": { "theater": 60, "classroom": 40, "boardroom": 24, "banquet": 50 } },
+    { "id": "boardroom", "name": "Executive Boardroom", "description": "Fixed boardroom table, 85\" display, video conferencing.", "full_day_rate": 450, "half_day_rate": 275, "capacity": { "boardroom": 16 } },
+    { "id": "rooftop_terrace", "name": "Rooftop Terrace", "description": "Open-air terrace with skyline views. Seasonal.", "full_day_rate": 1800, "half_day_rate": 1100, "capacity": { "reception": 150, "banquet": 100 }, "available_months": [5, 6, 7, 8, 9], "availability_note": "outdoor venue, open May–September" }
+  ],
+  "food_beverage": [
+    { "id": "continental_breakfast", "name": "Continental breakfast", "category": "breakfast", "unit": "per_person", "price": 28 },
+    { "id": "hot_breakfast_buffet", "name": "Hot breakfast buffet", "category": "breakfast", "unit": "per_person", "price": 38, "min_guests": 20 },
+    { "id": "coffee_break", "name": "All-day coffee & snack break (AM + PM refresh)", "category": "break", "unit": "per_person", "price": 18 },
+    { "id": "working_lunch", "name": "Working lunch buffet", "category": "lunch", "unit": "per_person", "price": 45 },
+    { "id": "plated_dinner", "name": "Plated dinner (3 courses)", "category": "dinner", "unit": "per_person", "price": 75, "min_guests": 20 },
+    { "id": "buffet_dinner", "name": "Chef's buffet dinner", "category": "dinner", "unit": "per_person", "price": 85, "min_guests": 30 },
+    { "id": "reception_canapes", "name": "Reception canapés (1 hour, 6 pieces pp)", "category": "reception", "unit": "per_person", "price": 42, "min_guests": 25 },
+    { "id": "hosted_bar", "name": "Hosted bar package (3 hours, beer/wine/spirits)", "category": "beverage", "unit": "per_person", "price": 48, "min_guests": 25 }
+  ],
+  "add_ons": [
+    { "id": "av_package", "name": "AV package (projector, screen, 2 mics, staging)", "category": "av", "unit": "per_day", "price": 400, "service_charge_applies": true },
+    { "id": "extra_mic", "name": "Additional wireless microphone", "category": "av", "unit": "per_day", "price": 75, "service_charge_applies": true, "max_quantity": 12 },
+    { "id": "livestream", "name": "Livestream & recording crew", "category": "av", "unit": "per_day", "price": 1800, "service_charge_applies": true },
+    { "id": "meeting_wifi", "name": "Dedicated high-bandwidth meeting Wi-Fi", "category": "technology", "unit": "per_day", "price": 300 },
+    { "id": "registration_desk", "name": "Staffed registration desk", "category": "services", "unit": "per_day", "price": 150 },
+    { "id": "airport_shuttle", "name": "Airport shuttle (O'Hare, 50-seat coach, one way)", "category": "transport", "unit": "per_event", "price": 650 },
+    { "id": "welcome_amenity", "name": "In-room welcome amenity", "category": "amenity", "unit": "per_person", "price": 25 },
+    { "id": "valet_parking", "name": "Valet parking (per car per day)", "category": "transport", "unit": "per_day", "price": 55 }
+  ],
+  "packages": [
+    {
+      "id": "day_meeting_package",
+      "name": "Day Meeting Package",
+      "description": "All-inclusive per-person day rate for daytime meetings.",
+      "price": 115,
+      "includes": ["all-day coffee & snack break", "working lunch buffet", "dedicated meeting Wi-Fi", "notepads & water"],
+      "includes_items": ["coffee_break", "working_lunch", "meeting_wifi"],
+      "min_guests": 15,
+      "tax_category": "fnb",
+      "service_charge_applies": true,
+      "counts_toward_fnb_minimum": true
+    }
+  ],
+  "pricing_rules": {
+    "seasons": [
+      { "name": "Fall convention season", "start": "09-01", "end": "11-15", "room_multiplier": 1.15, "space_multiplier": 1.1 },
+      { "name": "Winter value season", "start": "12-15", "end": "02-28", "room_multiplier": 0.85, "space_multiplier": 0.9 }
+    ],
+    "weekend_nights": ["Fri", "Sat"],
+    "weekend_room_multiplier": 0.9,
+    "group_room_discounts": [
+      { "min_rooms_per_night": 20, "pct": 5 },
+      { "min_rooms_per_night": 30, "pct": 10 },
+      { "min_rooms_per_night": 75, "pct": 15 }
+    ],
+    "length_of_stay_discounts": [
+      { "min_nights": 5, "pct": 5 }
+    ],
+    "early_booking": { "days_in_advance": 180, "pct": 7 },
+    "discount_stacking": "best_only",
+    "comp_rooms": { "one_per_room_nights": 50, "max_comp_nights": 6 },
+    "fnb_minimum": { "amount": 1500, "basis": "per_day" },
+    "service_charge_pct": 22,
+    "taxes": {
+      "rooms_pct": 17.4,
+      "fnb_pct": 11.75,
+      "other_pct": 10.25,
+      "service_charge_taxable": true
+    }
+  },
+  "constraints": {
+    "min_nights": 1,
+    "max_nights": 14,
+    "min_rooms_per_night": 10,
+    "max_rooms_per_night": 200,
+    "min_lead_time_days": 14,
+    "blackout_dates": [
+      { "start": "2026-12-31", "end": "2027-01-01", "reason": "New Year's Eve gala (hotel sold out)" },
+      { "start": "2027-08-09", "end": "2027-08-12", "reason": "Citywide convention — no new group blocks" }
+    ]
+  },
+  "negotiation": {
+    "max_discretionary_discount_pct": 5,
+    "discretionary_applies_to": "rooms_and_spaces",
+    "discretionary_min_subtotal": 20000,
+    "max_concessions": 2,
+    "concessions": [
+      { "id": "comp_wifi", "name": "Complimentary meeting Wi-Fi", "description": "Waives the dedicated meeting Wi-Fi charge.", "waives_add_on_id": "meeting_wifi", "min_room_nights": 60 },
+      { "id": "suite_upgrade", "name": "One complimentary suite upgrade for the event organizer", "description": "Organizer's room upgraded to an Executive Suite at the group rate.", "min_room_nights": 50 },
+      { "id": "comp_parking", "name": "Complimentary valet parking for 2 event staff cars", "description": "Two staff cars park free for the event duration.", "min_subtotal": 15000 }
+    ]
+  },
+  "policies": {
+    "deposit_pct": 25,
+    "deposit_terms": "25% deposit due on contract signature; balance due 14 days before arrival.",
+    "cancellation": "Free cancellation up to 90 days before arrival. 50% of the total is due if cancelled 30–89 days out; 100% within 30 days.",
+    "attrition": "Group may reduce the room block by up to 20% without penalty until 30 days before arrival.",
+    "other": "Rates are net of commissions. Prices subject to final contract."
+  },
+  "upsells": [
+    { "item_id": "av_package", "pitch": "Our in-house AV package covers projector, screen, mics and staging — no outside vendor coordination.", "when": "Any plenary or presentation session." },
+    { "item_id": "reception_canapes", "pitch": "A welcome reception on arrival night is the best networking moment of most sales conferences.", "when": "Multi-day events with out-of-town attendees." },
+    { "item_id": "deluxe_lakeview", "pitch": "Lake-view rooms with lounge access for speakers, VIPs or top performers.", "when": "Sales kickoffs, incentive or award components, executives/speakers attending." },
+    { "item_id": "rooftop_terrace", "pitch": "Move the closing dinner or reception to the rooftop terrace for skyline views.", "when": "Evening events between May and September." },
+    { "item_id": "airport_shuttle", "pitch": "A coach from O'Hare keeps arrivals together and on time.", "when": "Most attendees are flying in." },
+    { "item_id": "livestream", "pitch": "Record or stream the keynote for remote team members.", "when": "Hybrid audience or content they want to reuse." }
+  ]
+}

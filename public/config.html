@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Group Proposal Agent — Configuration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>Group Proposal Agent</h1>
+    <a href="chat.html">Chat</a>
+    <a href="config.html"><b>Configuration</b></a>
+    <span class="spacer"></span>
+  </header>
+  <div class="cfg">
+    <aside>
+      <div style="display:flex; gap:6px; margin-bottom:10px">
+        <button class="primary" id="newBtn" title="Start a new hotel config from a blank template">+ New config</button>
+        <button id="dupBtn" title="Copy the selected config into a new one">Duplicate</button>
+      </div>
+      <div id="list"></div>
+      <p class="small muted" style="margin-top:16px">Each config is a separate hotel agent: its own inventory, pricing rules, constraints, negotiation limits, policies and house rules. Saving takes effect for the next conversation started on the chat page.</p>
+    </aside>
+    <main>
+      <div class="toolbar">
+        <span class="tabs"><button id="tabForm" class="active">Form</button><button id="tabJson">JSON</button></span>
+        <button class="primary" id="saveBtn">Save</button>
+        <button id="chatBtn">Open in chat →</button>
+        <button id="resetBtn" title="Restore the shipped sample values">Reset sample</button>
+        <button class="danger" id="delBtn">Delete</button>
+        <span id="status" class="small muted"></span>
+      </div>
+      <div class="msgs" id="msgs"></div>
+      <div id="formView"></div>
+      <div id="jsonView" hidden><textarea id="jsonArea" spellcheck="false"></textarea></div>
+    </main>
+  </div>
+  <script src="config.js"></script>
+</body>
+</html>

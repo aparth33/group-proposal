@@ -1,0 +1,42 @@
+{
+  "id": "new-hotel",
+  "hotel": { "name": "New Hotel", "location": "", "description": "", "currency": "USD", "check_in_time": "3:00 PM", "check_out_time": "11:00 AM" },
+  "agent": {
+    "persona_name": "Alex",
+    "role": "Group Sales Manager",
+    "tone": "Friendly and professional.",
+    "greeting": "Hi! Tell me about your group event and I'll put together a proposal.",
+    "house_rules": []
+  },
+  "rooms": [
+    { "id": "standard", "name": "Standard room", "description": "", "base_rate": 150, "inventory": 50, "max_occupancy": 2 }
+  ],
+  "meeting_spaces": [
+    { "id": "main_hall", "name": "Main hall", "description": "", "full_day_rate": 1500, "half_day_rate": 900, "capacity": { "theater": 150, "classroom": 80, "banquet": 100, "reception": 180 } }
+  ],
+  "food_beverage": [
+    { "id": "coffee_break", "name": "Coffee break", "category": "break", "unit": "per_person", "price": 15 },
+    { "id": "lunch", "name": "Lunch buffet", "category": "lunch", "unit": "per_person", "price": 40 }
+  ],
+  "add_ons": [
+    { "id": "av_package", "name": "AV package", "category": "av", "unit": "per_day", "price": 350, "service_charge_applies": true }
+  ],
+  "packages": [],
+  "pricing_rules": {
+    "seasons": [],
+    "weekend_nights": ["Fri", "Sat"],
+    "weekend_room_multiplier": 1,
+    "group_room_discounts": [{ "min_rooms_per_night": 25, "pct": 10 }],
+    "length_of_stay_discounts": [],
+    "early_booking": { "days_in_advance": 0, "pct": 0 },
+    "discount_stacking": "best_only",
+    "comp_rooms": { "one_per_room_nights": 40, "max_comp_nights": 4 },
+    "fnb_minimum": { "amount": 0, "basis": "per_event" },
+    "service_charge_pct": 20,
+    "taxes": { "rooms_pct": 12, "fnb_pct": 8, "other_pct": 8, "service_charge_taxable": true, "per_guest_night_fee": 0, "per_guest_night_label": "City tax" }
+  },
+  "constraints": { "min_nights": 1, "max_nights": 14, "min_rooms_per_night": 10, "max_rooms_per_night": 50, "min_lead_time_days": 14, "blackout_dates": [] },
+  "negotiation": { "max_discretionary_discount_pct": 5, "discretionary_applies_to": "rooms", "discretionary_min_subtotal": 10000, "max_concessions": 1, "concessions": [] },
+  "policies": { "deposit_pct": 25, "deposit_terms": "", "cancellation": "", "attrition": "", "other": "" },
+  "upsells": []
+}

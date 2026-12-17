@@ -1,0 +1,16 @@
+{
+  "name": "group-proposal-agent",
+  "version": "1.0.0",
+  "description": "Conversational agent that assembles and negotiates hotel group proposals from editable per-hotel configs",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/pricing.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "express": "^4.21.2"
+  }
+}

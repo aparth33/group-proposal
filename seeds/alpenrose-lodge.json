@@ -1,0 +1,147 @@
+{
+  "id": "alpenrose-lodge",
+  "hotel": {
+    "name": "Alpenrose Mountain Lodge",
+    "location": "Engelberg, Switzerland (fictional property)",
+    "description": "62-room boutique mountain resort for leadership offsites and team retreats. Leisure-driven: weekends and ski season are peak. One main hall, a library salon, a summer terrace and a private wine cellar. Breakfast is included in all room rates.",
+    "currency": "EUR",
+    "check_in_time": "3:00 PM",
+    "check_out_time": "11:00 AM"
+  },
+  "agent": {
+    "persona_name": "Lena",
+    "role": "Events & Retreats Coordinator",
+    "tone": "Warm, personal, a little storytelling about the setting — but always precise about numbers.",
+    "greeting": "Grüezi! I'm Lena, the events coordinator at Alpenrose Mountain Lodge. Planning a retreat or offsite in the mountains? Tell me about your group and I'll design something for you.",
+    "house_rules": [
+      "Breakfast is included in every room rate — mention it when you present room prices and never sell breakfast separately.",
+      "For multi-day retreats, suggest at least one outdoor or team activity (ski passes Dec–Apr, guided hike or terrace in summer).",
+      "Recommend the Full Board Residential package to groups staying 2+ nights who want lunch and dinner on site.",
+      "The lodge is small: if a group needs more than 55 rooms, say honestly that we cannot host them rather than proposing a partial block."
+    ]
+  },
+  "rooms": [
+    { "id": "classic_double", "name": "Classic Double", "description": "Pine-panelled double, valley view, breakfast included.", "base_rate": 165, "inventory": 30, "max_occupancy": 2 },
+    { "id": "superior_mountain", "name": "Superior Mountain-View", "description": "Balcony facing the Titlis glacier, breakfast included.", "base_rate": 215, "inventory": 16, "max_occupancy": 2 },
+    { "id": "junior_suite", "name": "Junior Suite", "description": "Sitting area and fireplace, breakfast included.", "base_rate": 320, "inventory": 6, "max_occupancy": 3 },
+    { "id": "family_chalet", "name": "Private Chalet (sleeps 6)", "description": "Three-bedroom chalet on the grounds — great for sharing teams. Breakfast included.", "base_rate": 690, "inventory": 3, "max_occupancy": 6 }
+  ],
+  "meeting_spaces": [
+    { "id": "edelweiss_hall", "name": "Edelweiss Hall", "description": "Main hall, floor-to-ceiling windows, daylight.", "full_day_rate": 1600, "half_day_rate": 950, "capacity": { "theater": 120, "classroom": 70, "banquet": 90, "reception": 150, "u_shape": 40 } },
+    { "id": "library_salon", "name": "Library Salon", "description": "Intimate wood-panelled salon with fireplace.", "full_day_rate": 450, "half_day_rate": 280, "capacity": { "boardroom": 14, "theater": 25 } },
+    { "id": "summit_terrace", "name": "Summit Terrace", "description": "Open-air terrace with glacier views.", "full_day_rate": 900, "half_day_rate": 550, "capacity": { "reception": 80, "banquet": 60 }, "available_months": [6, 7, 8, 9], "availability_note": "summer only, June–September" },
+    { "id": "wine_cellar", "name": "Vaulted Wine Cellar (private dining)", "description": "Candle-lit 17th-century cellar for private dinners.", "full_day_rate": 600, "half_day_rate": 600, "capacity": { "banquet": 28 }, "rental_waived_if_fnb_over": 2500 }
+  ],
+  "food_beverage": [
+    { "id": "coffee_break", "name": "Coffee break with Swiss pastries", "category": "break", "unit": "per_person", "price": 14 },
+    { "id": "lunch_two_course", "name": "Two-course seasonal lunch", "category": "lunch", "unit": "per_person", "price": 38 },
+    { "id": "dinner_three_course", "name": "Three-course alpine dinner", "category": "dinner", "unit": "per_person", "price": 68, "min_guests": 10 },
+    { "id": "fondue_night", "name": "Cheese fondue evening", "category": "dinner", "unit": "per_person", "price": 55, "min_guests": 12 },
+    { "id": "wine_pairing", "name": "Swiss wine pairing (per dinner)", "category": "beverage", "unit": "per_person", "price": 35 },
+    { "id": "apres_reception", "name": "Après-ski / sunset reception (glühwein or spritz + bites)", "category": "reception", "unit": "per_person", "price": 29, "min_guests": 15 }
+  ],
+  "add_ons": [
+    { "id": "av_kit", "name": "AV kit (projector, screen, sound, clicker)", "category": "av", "unit": "per_day", "price": 250 },
+    { "id": "ski_pass", "name": "Engelberg-Titlis ski pass", "category": "activity", "unit": "per_person_per_day", "price": 62, "available_months": [12, 1, 2, 3, 4], "availability_note": "ski season Dec–Apr" },
+    { "id": "guided_hike", "name": "Guided half-day mountain hike", "category": "activity", "unit": "per_person", "price": 45, "available_months": [5, 6, 7, 8, 9, 10], "availability_note": "May–October" },
+    { "id": "snowshoe_tour", "name": "Guided snowshoe tour", "category": "activity", "unit": "per_person", "price": 48, "available_months": [12, 1, 2, 3], "availability_note": "December–March" },
+    { "id": "spa_access", "name": "Spa & thermal pool access (day)", "category": "wellness", "unit": "per_person", "price": 40 },
+    { "id": "team_workshop", "name": "Facilitated team-building workshop (half day)", "category": "activity", "unit": "per_event", "price": 1200 },
+    { "id": "zurich_transfer", "name": "Coach transfer Zurich Airport ↔ lodge (one way, 49 seats)", "category": "transport", "unit": "per_event", "price": 480 }
+  ],
+  "packages": [
+    {
+      "id": "retreat_day_package",
+      "name": "Alpine Retreat Day Package",
+      "description": "Per-person day rate covering the main hall, breaks, lunch and AV.",
+      "price": 89,
+      "includes": ["Edelweiss Hall", "two coffee breaks", "two-course lunch", "AV kit"],
+      "includes_items": ["edelweiss_hall", "coffee_break", "lunch_two_course", "av_kit"],
+      "min_guests": 20,
+      "max_guests": 70,
+      "tax_category": "fnb",
+      "service_charge_applies": false,
+      "counts_toward_fnb_minimum": true
+    },
+    {
+      "id": "full_board",
+      "name": "Full Board Residential",
+      "description": "Lunch and three-course dinner each day plus breaks, for residential groups.",
+      "price": 125,
+      "includes": ["two coffee breaks", "two-course lunch", "three-course alpine dinner"],
+      "includes_items": ["coffee_break", "lunch_two_course", "dinner_three_course"],
+      "min_guests": 10,
+      "tax_category": "fnb",
+      "service_charge_applies": false,
+      "counts_toward_fnb_minimum": true
+    }
+  ],
+  "pricing_rules": {
+    "seasons": [
+      { "name": "Festive & ski peak", "start": "12-20", "end": "03-15", "room_multiplier": 1.35, "space_multiplier": 1.2 },
+      { "name": "Summer high season", "start": "07-01", "end": "08-31", "room_multiplier": 1.2, "space_multiplier": 1.1 },
+      { "name": "Spring shoulder", "start": "04-15", "end": "05-31", "room_multiplier": 0.8, "space_multiplier": 0.85 },
+      { "name": "Autumn shoulder", "start": "10-15", "end": "11-30", "room_multiplier": 0.8, "space_multiplier": 0.85 }
+    ],
+    "weekend_nights": ["Fri", "Sat"],
+    "weekend_room_multiplier": 1.15,
+    "group_room_discounts": [
+      { "min_rooms_per_night": 15, "pct": 5 },
+      { "min_rooms_per_night": 25, "pct": 10 }
+    ],
+    "length_of_stay_discounts": [
+      { "min_nights": 3, "pct": 7 },
+      { "min_nights": 5, "pct": 12 }
+    ],
+    "early_booking": { "days_in_advance": 150, "pct": 5 },
+    "discount_stacking": "compound",
+    "comp_rooms": { "one_per_room_nights": 30, "max_comp_nights": 3 },
+    "fnb_minimum": { "amount": 3000, "basis": "per_event" },
+    "service_charge_pct": 0,
+    "taxes": {
+      "rooms_pct": 3.8,
+      "fnb_pct": 8.1,
+      "other_pct": 8.1,
+      "service_charge_taxable": false,
+      "per_guest_night_fee": 4.5,
+      "per_guest_night_label": "Engelberg tourist tax"
+    }
+  },
+  "constraints": {
+    "min_nights": 2,
+    "max_nights": 10,
+    "min_rooms_per_night": 8,
+    "max_rooms_per_night": 55,
+    "min_lead_time_days": 30,
+    "blackout_dates": [
+      { "start": "2026-12-24", "end": "2027-01-02", "reason": "Festive season — leisure guests only" },
+      { "start": "2027-02-12", "end": "2027-02-14", "reason": "Ski World Cup weekend — lodge sold out" }
+    ]
+  },
+  "negotiation": {
+    "max_discretionary_discount_pct": 8,
+    "discretionary_applies_to": "rooms",
+    "discretionary_min_subtotal": 15000,
+    "max_concessions": 2,
+    "concessions": [
+      { "id": "comp_spa", "name": "Complimentary spa access for the whole group", "description": "Waives the spa access charge.", "waives_add_on_id": "spa_access", "min_room_nights": 60 },
+      { "id": "welcome_gluhwein", "name": "Welcome glühwein/spritz on arrival", "description": "Small welcome drink at check-in, on the house." },
+      { "id": "late_checkout", "name": "Late check-out (2 PM) for the group", "description": "Subject to availability on departure day.", "min_room_nights": 30 }
+    ]
+  },
+  "policies": {
+    "deposit_pct": 30,
+    "deposit_terms": "30% deposit on confirmation; balance due 30 days before arrival.",
+    "cancellation": "Free cancellation up to 120 days before arrival; 50% within 60–119 days; 100% within 60 days.",
+    "attrition": "Room block may be reduced by up to 10% until 45 days before arrival.",
+    "other": "Swiss VAT and tourist tax are shown separately. Breakfast is included in room rates."
+  },
+  "upsells": [
+    { "item_id": "full_board", "pitch": "Full board keeps the group together on site and is cheaper than booking lunch and dinner separately.", "when": "Residential groups staying 2+ nights." },
+    { "item_id": "ski_pass", "pitch": "Afternoons on the slopes are the highlight of a winter offsite.", "when": "December–April stays." },
+    { "item_id": "guided_hike", "pitch": "A guided hike to the glacier lake is a perfect team reset.", "when": "May–October stays." },
+    { "item_id": "wine_cellar", "pitch": "A candle-lit dinner in our 17th-century cellar — rental is waived if dinner spend passes €2,500.", "when": "Groups of up to 28 wanting a memorable dinner." },
+    { "item_id": "superior_mountain", "pitch": "Glacier-view balconies for leadership or speakers.", "when": "Leadership offsites or VIPs." },
+    { "item_id": "zurich_transfer", "pitch": "A coach from Zurich Airport makes the arrival effortless.", "when": "International or flying attendees." }
+  ]
+}
